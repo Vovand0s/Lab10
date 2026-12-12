@@ -8,7 +8,7 @@
 | --- | --- |
 | [University-English.vpp](src/visualParadigm/University-English.vpp) | Основной проект Visual Paradigm с четырьмя UML-диаграммами |
 | [University-English-Reverse.vpp](src/visualParadigm/University-English-Reverse.vpp) | Диаграмма классов, восстановленная из Java через Instant Reverse |
-| [University-English-Java.zip](/src/visualParadigm/result.png) | Скрин выполнения |
+| [Result.png](/src/visualParadigm/result.png) | Скрин выполнения |
 
 ## Диаграммы
 
